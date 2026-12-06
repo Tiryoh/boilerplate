@@ -1,28 +1,28 @@
-## Related Issue / 関連 Issue
+## Related Issue
 
 Closes #
 
-## Rationale / 理由
+## Rationale
 
 <!-- Start with one sentence on what this PR does and why, then explain why the change is needed. / 1文目に、この PR が何をなぜするのかを書き、続けてこの変更が必要な理由を書いてください。 -->
 
-## What Changed / 何を変えたか
+## What Changed
 
 -
 
-## Scope / スコープ
+## Scope
 
 <!-- What this PR covers and what it leaves out. / この PR で扱う範囲と、扱わない範囲を書いてください。 -->
 
-## Trade-offs / トレードオフ
+## Trade-offs
 
 <!-- What was given up or made worse in exchange. / この変更と引き換えに諦めたこと、悪くなることを書いてください。 -->
 
-## Verification / 確認したこと
+## Verification
 
 <!-- What you verified, with the logs and command history used. / 確認した内容を、確認に使ったログと実行履歴とともに書いてください。 -->
 
-## AI Disclosure / AI の使用について
+## AI Disclosure
 
 <!-- If you used AI tools, check the box and fill in the details. / AI ツールを使用した場合はチェックを入れて詳細を記載してください。 -->
 
