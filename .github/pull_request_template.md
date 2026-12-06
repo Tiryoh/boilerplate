@@ -24,13 +24,23 @@ Closes #
 
 ## AI Disclosure
 
-<!-- If you used AI tools, check the box and fill in the details. / AI ツールを使用した場合はチェックを入れて詳細を記載してください。 -->
+<!--
+If you used AI tools, check the first box and fill in the details.
+Only a human checks the second box, after reviewing all changes.
 
-- [ ] I used AI tools to help create this PR / この PR の作成に AI ツールを使用しました
-  - AI model / 使用モデル:
-  - How it was used / 使用方法:
-- [ ] A human has reviewed all changes in this PR / 人間がこの PR のすべての変更をレビューしました
+AI ツールを使用した場合は、1つ目にチェックを入れて詳細を記載してください。
+- I used AI tools to help create this PR: この PR の作成に AI ツールを使用しました
+- AI model: 使用モデル
+- How it was used: 使用方法
+2つ目は、すべての変更をレビューした人間だけがチェックします。
+- A human has reviewed all changes in this PR: 人間がこの PR のすべての変更をレビューしました
+-->
+
+- [ ] I used AI tools to help create this PR
+  - AI model:
+  - How it was used:
+- [ ] A human has reviewed all changes in this PR
+
+<!-- この PR を提出することで、この貢献が MIT ライセンスのもとで公開されることに同意します。 -->
 
 > By submitting this PR, I agree that this contribution is licensed under the [MIT License](https://github.com/Tiryoh/boilerplate/blob/main/LICENSE).
->
-> この PR を提出することで、この貢献が [MIT ライセンス](https://github.com/Tiryoh/boilerplate/blob/main/LICENSE) のもとで公開されることに同意します。
