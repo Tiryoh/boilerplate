@@ -29,7 +29,8 @@ Closes #
 - [ ] I used AI tools to help create this PR / この PR の作成に AI ツールを使用しました
   - AI model / 使用モデル:
   - How it was used / 使用方法:
+- [ ] A human has reviewed all changes in this PR / 人間がこの PR のすべての変更をレビューしました
 
-> By submitting this PR, I confirm that a human has reviewed all changes and that this contribution is licensed under the [MIT License](https://github.com/Tiryoh/boilerplate/blob/main/LICENSE).
+> By submitting this PR, I agree that this contribution is licensed under the [MIT License](https://github.com/Tiryoh/boilerplate/blob/main/LICENSE).
 >
-> この PR を提出することで、人間がすべての変更をレビュー済みであること、およびこの貢献が [MIT ライセンス](https://github.com/Tiryoh/boilerplate/blob/main/LICENSE) のもとで公開されることに同意します。
+> この PR を提出することで、この貢献が [MIT ライセンス](https://github.com/Tiryoh/boilerplate/blob/main/LICENSE) のもとで公開されることに同意します。

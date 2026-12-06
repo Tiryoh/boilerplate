@@ -34,6 +34,7 @@ Design and requirements are documented under `docs/`. ADRs are in `docs/adr/`.
   7. AI Disclosure
 - Under "Verification", attach the logs and command history used for verification.
 - Under "AI Disclosure", list the models used. The harness is not required there.
+- Leave the "A human has reviewed all changes" checkbox unchecked. Only a human checks it.
 
 ## ADRs
 
