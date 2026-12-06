@@ -31,7 +31,9 @@ if [ "$slug" = "$TEMPLATE_SLUG" ]; then
   echo "error: this is the template repository itself. Nothing to replace." >&2
   exit 1
 fi
-if [ -n "$(git status --porcelain)" ]; then
+# After `git init`, there are no commits and every template file is untracked,
+# so check for uncommitted changes only when HEAD exists.
+if git rev-parse -q --verify HEAD >/dev/null && [ -n "$(git status --porcelain)" ]; then
   echo "error: the working tree has uncommitted changes. Commit or stash them first." >&2
   exit 1
 fi
@@ -55,7 +57,8 @@ rewrite() {
 
 # 1. Repository URLs and the clone directory name.
 #    Exact matches only, so shared references such as Tiryoh/commit-provenance stay.
-git ls-files -z | while IFS= read -r -d '' file; do
+#    Untracked files are included for repositories started with `git init`.
+git ls-files -z --cached --others --exclude-standard | while IFS= read -r -d '' file; do
   # setup.sh is removed and README.md is replaced below.
   case "$file" in setup.sh | README.md) continue ;; esac
   grep -Iq . "$file" 2>/dev/null || continue
@@ -86,7 +89,7 @@ echo "removed: setup.sh"
 
 echo
 echo "Fill in these by hand:"
-git grep -n 'TODO' -- . || true
+git grep -n --untracked 'TODO' -- . || true
 grep -n '^Copyright' LICENSE | sed 's/^/LICENSE:/; s/$/  (check the copyright holder)/'
 echo
-echo "Then review \`git diff\` and commit."
+echo "Then review the changes and commit."
