@@ -32,4 +32,4 @@ Closes #
 
 > By submitting this PR, I confirm that a human has reviewed all changes and that this contribution is licensed under the [MIT License](https://github.com/Tiryoh/boilerplate/blob/main/LICENSE).
 >
-> この PR を提出することで、人間がすべての変更をレビュー済みであること、およびこの貢献が [MIT ライセンス](LICENSE) のもとで公開されることに同意します。
+> この PR を提出することで、人間がすべての変更をレビュー済みであること、およびこの貢献が [MIT ライセンス](https://github.com/Tiryoh/boilerplate/blob/main/LICENSE) のもとで公開されることに同意します。
