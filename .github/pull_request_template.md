@@ -2,23 +2,25 @@
 
 Closes #
 
-## Summary / 概要
+## Rationale / 理由
 
-<!-- Describe your changes briefly. / 変更内容を簡潔に説明してください。 -->
+<!-- Start with one sentence on what this PR does and why, then explain why the change is needed. / 1文目に、この PR が何をなぜするのかを書き、続けてこの変更が必要な理由を書いてください。 -->
 
-## Changes / 変更内容
+## What Changed / 何を変えたか
 
 -
 
-## How to Test / テスト方法
+## Scope / スコープ
 
-<!-- How can the reviewer verify this change? / レビュアーがこの変更を確認する方法を記載してください。 -->
+<!-- What this PR covers and what it leaves out. / この PR で扱う範囲と、扱わない範囲を書いてください。 -->
 
-## Checklist
+## Trade-offs / トレードオフ
 
-- [ ] Lint passes with zero warnings / Lint が警告ゼロで通ること
-- [ ] Tests pass / テストが通ること
-- [ ] Build succeeds / ビルドが成功すること
+<!-- What was given up or made worse in exchange. / この変更と引き換えに諦めたこと、悪くなることを書いてください。 -->
+
+## Verification / 確認したこと
+
+<!-- What you verified, with the logs and command history used. / 確認した内容を、確認に使ったログと実行履歴とともに書いてください。 -->
 
 ## AI Disclosure / AI の使用について
 

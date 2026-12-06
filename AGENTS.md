@@ -1,5 +1,40 @@
 # AGENTS.md
 
+Design and requirements are documented under `docs/`. ADRs are in `docs/adr/`.
+
+## Workflow
+
+- Before starting, restate the goal and make only the minimum change that meets it.
+- When changing code, reconsider the design from scratch and keep the change minimal.
+- First check whether any code has become unnecessary and whether the code can be kept small.
+- After a change, always verify that it actually works.
+- Fix the root cause of a bug, not the symptom.
+- Make reversible changes without asking, and explain why you chose them. Ask for confirmation only before irreversible operations, such as deleting data, deploying, pushing, merging, or force-pushing.
+
+## Tests
+
+- Understand the requirements and turn the expected behavior into tests. Do not test implementation details.
+
+## Comments and Documentation
+
+- Keep comments to a minimum, and write only what explains the intent of the code.
+- Do not write the history of discussions, decisions, or the reasons for choices in code. Record them only in the PR and in documents under `docs/` (ADRs in `docs/adr/`).
+
+## Pull Requests
+
+- Open pull requests as ready for review, not as drafts.
+- Use `type(scope): subject` for the title.
+- Fill in `.github/pull_request_template.md`. Keep its `##` headings in order and each section to at most 40 lines:
+  1. Related Issue
+  2. Rationale
+  3. What Changed
+  4. Scope
+  5. Trade-offs
+  6. Verification
+  7. AI Disclosure
+- Under "Verification", attach the logs and command history used for verification.
+- Under "AI Disclosure", list the models used. The harness is not required there.
+
 ## ADRs
 
 Use an Architecture Decision Record when a change needs to preserve the reason behind a design choice, not just the implementation details.
