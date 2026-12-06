@@ -5,15 +5,34 @@ It includes agent instructions (`AGENTS.md`), the ADR directory, contribution gu
 
 ## After Creating a Repository
 
-Create a new repository from this template, clone it, and run:
+Run `setup.sh` once in the root of the new repository.
+
+### From the GitHub Template
 
 ```console
+gh repo create <owner>/<repo> --template Tiryoh/boilerplate --private --clone
+cd <repo>
 ./setup.sh
 ```
 
+The "Use this template" button on GitHub gives the same result.
+
+### From `git init`
+
+Copy the template files without their history, then run `setup.sh`.
+
+```console
+mkdir <repo> && cd <repo>
+git init
+curl -sSL https://github.com/Tiryoh/boilerplate/archive/refs/heads/main.tar.gz | tar xz --strip-components=1
+./setup.sh <owner>/<repo>
+```
+
+### Arguments and Checks
+
 `<owner>/<repo>` is read from the `origin` URL.
 If there is no `origin`, pass it as an argument: `./setup.sh <owner>/<repo>`.
-If the working tree has uncommitted changes, the script exits without changing anything.
+If the repository has commits and the working tree has uncommitted changes, the script exits without changing anything.
 
 setup.sh makes the following changes and then removes itself.
 
@@ -29,7 +48,7 @@ Fill in the following by hand. The script also prints them when it finishes.
 - The TODO comments in `CONTRIBUTING.md` (development setup steps, in both the English and Japanese sections)
 - The copyright holder in `LICENSE`
 
-Then review `git diff` and commit.
+Then review the changes and commit.
 
 ## Not Replaced
 
