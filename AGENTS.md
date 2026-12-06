@@ -42,3 +42,14 @@ Describe the positive effects, negative effects, and ongoing maintenance cost.
 
 Capture the invariants, tests, and checks that should hold after the decision is implemented.
 ```
+
+## Commit Provenance
+
+Follow https://github.com/Tiryoh/commit-provenance/blob/main/commit-provenance.md for commit provenance.
+When AI assisted a commit, add one line per harness and model at the end of the message:
+
+```text
+Assisted-by: harness=<harness-id>/<version> model=<provider>/<model-id>
+```
+
+Run `prek install` once after cloning to enable the `commit-msg` hook that checks this format.
