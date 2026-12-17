@@ -44,3 +44,8 @@ AI ツールを使用した場合は、1つ目にチェックを入れて詳細�
 <!-- この PR を提出することで、この貢献が MIT ライセンスのもとで公開されることに同意します。 -->
 
 > By submitting this PR, I agree that this contribution is licensed under the [MIT License](https://github.com/Tiryoh/boilerplate/blob/main/LICENSE).
+
+<!--
+Collect all Assisted-by lines from the PR's commits, deduplicate exact lines, and put them at the very end of the PR body after a blank line. PR-only entries are also allowed; commits without Assisted-by lines are allowed.
+PR のすべてのコミットから Assisted-by 行を集め、完全に一致する行を重複排除し、空行を挟んで PR 本文の末尾に記載してください。PR 固有の行を追加しても、Assisted-by 行のないコミットがあっても構いません。
+-->

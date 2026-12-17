@@ -35,6 +35,8 @@ Design and requirements are documented under `docs/`. ADRs are in `docs/adr/`.
 - Under "Verification", attach the logs and command history used for verification.
 - Under "AI Disclosure", list the models used. The harness is not required there.
 - Leave the "A human has reviewed all changes" checkbox unchecked. Only a human checks it.
+- This project uses squash merges. Collect the `Assisted-by` trailers from all PR commits, remove exact duplicate lines, and place them at the end of the PR body, separated from the preceding text by a blank line. PR-only additions are allowed; commits without trailers do not require one.
+- Before confirming a squash merge, verify that the resulting commit message retains the PR trailer block.
 
 ## ADRs
 

@@ -29,6 +29,7 @@ cd boilerplate
 
 - Reference the related Issue in your PR description (e.g., `Closes #123`).
 - Keep changes focused — one PR per issue.
+- This project uses squash merges. Collect all `Assisted-by` lines from the PR's commits, deduplicate exact lines, and place them at the very end of the PR description after a blank line. You may add PR-only entries; commits without `Assisted-by` lines are allowed.
 - By submitting a Pull Request, you agree that your contribution will be licensed under the [MIT License](LICENSE).
 
 ## Recognition
@@ -68,6 +69,7 @@ cd boilerplate
 
 - PR の説明に関連する Issue を記載してください (例: `Closes #123`)。
 - 変更は1つの Issue につき1つの PR にまとめてください。
+- このプロジェクトでは squash マージを使用します。PR のすべてのコミットから `Assisted-by` 行を集め、完全に一致する行を重複排除し、空行を挟んで PR 説明の末尾に記載してください。PR 固有の行を追加しても、`Assisted-by` 行のないコミットがあっても構いません。
 - プルリクエストを提出した時点で、その貢献が [MIT ライセンス](LICENSE) のもとで公開されることに同意したものとみなします。
 
 ## クレジット
